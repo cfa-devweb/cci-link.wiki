@@ -33,10 +33,10 @@ Pour créer un commit, l'utilisation de cette pratique est obligatoire.
 ### Tasks
 Liste des tasks
 
-*feat: feature
-*fix: réparation
-*docs: Documentation 
-*style: changement qui n'affecte pas le code(espace, tabulation, saut de ligne, etc .)
-*refactor: refonte du code
-*perf: amélioration de performance du code
-*test: tests
+* feat: feature
+* fix: réparation
+* docs: Documentation 
+* style: changement qui n'affecte pas le code(espace, tabulation, saut de ligne, etc .)
+* refactor: refonte du code
+* perf: amélioration de performance du code
+* test: tests
