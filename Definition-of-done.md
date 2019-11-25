@@ -23,10 +23,10 @@ commence par Minuscule CAMELCASE // méthode privée doivent être précédé d'
 2 reviews avant validation de la pull request 
 
 ## Validate-commit
-Pour créer un commit, l'utilisation de cette pratique est obligatoire.
+Pour créer un commit, l'utilisation de cette pratique est OBLIGATOIRE.
 ### Usage 
     tasks(team name):#n°ticket commit message
-
+commit message => courte description de l'action qui a était faite
 ### Tasks
 Liste des tasks
 
@@ -44,3 +44,7 @@ Liste des tasks
 * Database = db
 * Security = secu
 * Engineering = engin
+
+### Exemple
+
+    feat(engin):#15 add form connexion for "apprennant"
