@@ -19,9 +19,6 @@ commence par Minuscule CAMELCASE // méthode privée doivent être précédé d'
 ### Création de la branche : 
  feature + nom de la branche 
 
-### Commit : 
- Numéro de ticket et description 
-
 ### Validateur de code : 
 2 reviews avant validation de la pull request 
 
