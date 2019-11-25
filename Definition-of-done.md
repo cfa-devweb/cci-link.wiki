@@ -40,3 +40,10 @@ Liste des tasks
 * refactor: refonte du code
 * perf: amélioration de performance du code
 * test: tests
+
+### Team 
+
+* Plateform = plat
+* Database = db
+* Security = secu
+* Engineering = engin
