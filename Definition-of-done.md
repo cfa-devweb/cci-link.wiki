@@ -1,3 +1,4 @@
+# Convention
 ### Indentation : 
 Prettier, PHP Formatter 
 ### Nommage 
