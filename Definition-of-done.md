@@ -22,7 +22,7 @@ commence par Minuscule CAMELCASE // méthode privée doivent être précédé d'
 ### Validateur de code : 
 2 reviews avant validation de la pull request 
 
-## validate-commit
+## Validate-commit
 Pour créer un commit, l'utilisation de cette pratique est obligatoire.
 ### Usage 
     tasks(team name):#n°ticket commit message
