@@ -40,11 +40,11 @@ Liste des tasks
 
 ### Team 
 
-* Plateform = plat
-* Database = db
-* Security = secu
-* Engineering = engin
+* Plateform 
+* Database 
+* Security 
+* Engineering 
 
 ### Exemple
 
-    feat(engin):#15 add form connexion for "apprennant"
+    feat(engineering):#15 add form connexion for "apprennant"
