@@ -18,6 +18,7 @@ commence par Minuscule CAMELCASE // méthode privée doivent être précédé d'
 
 ### Création de la branche : 
  feature + nom de la branche 
+!!! ne pas oublier de supprimer sa branche apres l'avoir merge !!!
 
 ### Validateur de code : 
 2 reviews avant validation de la pull request 
