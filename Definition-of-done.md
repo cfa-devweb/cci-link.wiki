@@ -14,7 +14,7 @@ indiquer les types des paramètres et les valeurs retournées
 PascalCase
 
 ### Méthodes : 
-commence par Minuscule CAMELCASE // méthode privée doivent être précédé d'un underscore 
+commence par Minuscule camelcase // méthode privée doivent être précédé d'un underscore 
 
 ### Création de la branche : 
  feature + nom de la branche 
@@ -33,13 +33,13 @@ Liste des tasks
 
 * feat: feature
 * fix: réparation
-* docs: Documentation 
+* docs: documentation 
 * style: changement qui n'affecte pas le code(espace, tabulation, saut de ligne, etc .)
 * refactor: refonte du code
 * perf: amélioration de performance du code
 * test: tests
 
-### Team 
+### Teams 
 
 * Plateform 
 * Database 
@@ -48,4 +48,4 @@ Liste des tasks
 
 ### Exemple
 
-    feat(engineering):#15 add form connexion for "apprennant"
+    feat(engineering):#15 add form connexion for "apprenant"
