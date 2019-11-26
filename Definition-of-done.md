@@ -5,7 +5,7 @@ Prettier, PHP Formatter
 
 ### Nommage 
 ### Fonctions & Variables :
- PascalCase
+ camelcase
 
 ### Commentaires : 
 indiquer les types des paramètres et les valeurs retournées
